@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #5cb85c;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4cae4c;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+li.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+li button {
+    margin-left: 10px;
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+
+li button:hover {
+    background-color: #c9302c;
+}
+
+/* ----- Небольшие дополнения к заготовке ----- */
+
+/* текст задачи занимает всё свободное место и кликабелен */
+li span {
+    flex: 1;
+    cursor: pointer;
+    word-break: break-word;
+}
+
+/* подсветка пустого поля при ошибке */
+input[type="text"].error {
+    border-color: #d9534f;
+    background: #fff6f6;
+}
+
+/* ----- Фильтр задач ----- */
+.filter-section {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 8px 4px;
+    background-color: #e9ecef;
+    color: #333;
+}
+
+.filter-btn:hover {
+    background-color: #dee2e6;
+}
+
+.filter-btn.active {
+    background-color: #5cb85c;
+    color: white;
+}
+
+/* сообщение, когда в списке нет задач */
+#taskList:empty::before {
+    content: "Список пуст";
+    display: block;
+    padding: 10px;
+    text-align: center;
+    color: #999;
+}
